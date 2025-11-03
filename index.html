@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>my portfolio</title>
+
+  <!--box icons-->
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+  <!--custom css-->
+
+  <link rel="stylesheet"href="style.css">
+</head>
+<body>
+
+  <!--header design-->
+  <header class="header">
+    <a href="#"class="logo">portfolio</a>
+
+    <i class='bx bx-menu' id="menu-icon"></i>
+
+    <nav class="navbar">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">services</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#contact">Contact</a>
+      <a href="#feedback">Feedback</a>
+    </nav>
+  </header>
+  <!--home section design-->
+  <section class="home" id="home">
+    <div class="home-content">
+      <h3>Hello, it's Me</h3>
+      <h1>Elite web dev</h1>
+      <h3>And I'm a <span>Fullstack Developer</span></h3>
+      <p> And the founder of Elite Web Craft, a creative web development brand focused on building modern, responsive, and user-friendly digital experiences. I specialize in both front-end and back-end development, turning ideas into powerful, functional, and visually appealing websites and applications. Through Elite Web Craft, I aim to deliver innovative solutions that combine clean design, efficient code, and seamless user interaction — helping businesses and individuals grow their online presence with style and performance.</p>
+       <div class="social-media">
+  <a href="https://web.facebook.com/profile.php?id=61582972662039" target="_blank"><i class='bx bxl-facebook'></i></a>
+  <a href="https://x.com/Elitewebde" target="_blank"><i class='bx bxl-twitter'></i></a>
+ <a href="https://www.instagram.com/elitewebdev/" target="_blank">
+  <i class='bx bxl-instagram'></i>
+</a>
+  <a href="https://github.com/olawoyinabdulsalam202-star/portfolio" target="_blank"><i class='bx bxl-github'></i></a>
+</div>
+        <a href="cv.pdf" class="btn">Dowload Cv</a>
+    </div>
+
+    <div class="home-img">
+      <img src="images/home.jpg" alt="">
+
+    </div>
+  </section>
+
+  <!--about section design-->
+  <section class="about" id="about">
+    <div class="about-img">
+      <img src="images/About.jpg" alt="">
+    </div>
+
+    <div class="about-content">
+      <h2 class="heading">About <span>Me</span></h2>
+      <h3>Fullstack Developer!</h3>
+      <p>I'm Olawoyin Abdulsalam Akolawole, a passionate Full Stack Developer and founder of Elitewebcraft. I specialize in building fast, responsive, and user-friendly web applications using modern technologies. My focus is on creating clean, efficient code and bringing ideas to life through innovative digital solutions.
+
+
+</p>
+<a href="#" class="btn" onclick="toggleText(event)">Read More</a>
+
+<div id="moreText" style="display:none; margin-top:10px;">
+  <p>
+    I work with HTML, CSS, JavaScript, React, Node.js, Express, MongoDB, and other modern tools to craft both the frontend and backend of powerful web experiences.
+When I’m not coding, I explore new technologies, improve my skills, and work on creative projects like text-to-speech converters and shipping demo platforms..
+  </p>
+</div>
+
+<script>
+  function toggleText(event) {
+    event.preventDefault(); // stop page from jumping
+    const moreText = document.getElementById("moreText");
+    const btn = event.target;
+
+    if (moreText.style.display === "none" || moreText.style.display === "") {
+      moreText.style.display = "block";
+      btn.textContent = "Show Less";
+    } else {
+      moreText.style.display = "none";
+      btn.textContent = "Read More";
+    }
+  }
+</script>
+  </section>
+
+   <!--service section design-->
+  <section class="services" id="services">
+    <h2 class="heading">Our <span>Services</span></h2>
+
+    <div class="services-container">
+      <div class="services-box">
+      <i class='bx bx-code-alt'></i>
+        <h3>Web Development</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quidem?</p>
+        <a href="#" class="btn">Read More</a>
+      </div>
+
+      <div class="services-box">
+      <i class='bx bx bxs-paint'></i>
+        <h3>Graphics Design</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quidem?</p>
+        <a href="#" class="btn">Read More</a>
+      </div>
+
+      <div class="services-box">
+      <i class='bx bx-bar-chart-alt'></i>
+        <h3>digital Marketing</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quidem?</p>
+        <a href="#" class="btn">Read More</a>
+      </div>
+    </div>
+  </section>
+
+<!--portfolio section desin-->
+
+<section class="portfolio" id="portfolio">
+  <h2 class="headinng">Latest<span>Project</span></h2>
+
+  <div class="portfolio-container">
+    <div class="portfolio-box">
+      <img src="images/portfolio1.jpg" alt="">
+      <div class="portfolio-layer">
+        <h4>Text-To-speech-Converter</h4>
+        <a href="https://olawoyinabdulsalam202-star.github.io/Text-To-speech-converter-01/" target="_blank"><i class='bx bx-link-external'></i></a>
+      </div>
+    </div>
+
+    <div class="portfolio-box">
+      <img src="images/portfolio2.jpg" alt="">
+      <div class="portfolio-layer">
+        <h4>Web Design</h4>
+        <p><spann>COMING SOON!!</spann></p>
+        <a href="#"><i class='bx bx-link-external'></i></a>
+      </div>
+    </div>
+
+    <div class="portfolio-box">cx
+      <img src="images/portfolio3.jpg" alt="">
+      <div class="portfolio-layer">
+        <h4>Degital Marketing</h4>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Maiores, inventore?</p>
+        <a href="#"><i class='bx bx-link-external'></i></a>
+      </div>
+    </div>
+
+    <div class="portfolio-box">
+      <img src="images/portfolio4.jpg" alt="">
+      <div class="portfolio-layer">
+        <h4>Cyber Security</h4>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Maiores, inventore?</p>
+        <a href="#"><i class='bx bx-link-external'></i></a>
+      </div>
+    </div>
+
+    <div class="portfolio-box">
+      <img src="images/portfolio5.jpg" alt="">
+      <div class="portfolio-layer">
+        <h4>Web Development.</h4>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Maiores, inventore?</p>
+        <a href="#"><i class='bx bx-link-external'></i></a>
+      </div>
+    </div>
+
+
+    <div class="portfolio-box">
+      <img src="images/portfolio6.jpg" alt="">
+      <div class="portfolio-layer">
+        <h4>Mentorship</h4>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Maiores, inventore?</p>
+        <a href="#"><i class='bx bx-link-external'></i></a>
+      </div>
+    </div>
+
+  </div>
+</section> 
+
+<!--contact section design-->
+<section class="contact" id="contact">
+  <h2 class="heading">Contact<span>Me!</span></h2>
+
+  <form action="#">
+    <div class="input-box">
+      <input type="text" placeholder="Full Name">
+       <input type="email" placeholder="Email Address">
+    </div>
+     <div class="input-box">
+      <input type="number" placeholder="Mobile Number">
+       <input type="text" placeholder="Email Subject">
+    </div>
+   <textarea name="" id="" cols="30" rows="10" placeholder="Your Message"></textarea>
+   <input type="submit" value="Send Message" class="btn">
+
+  </form>
+  </section>
+
+  <section class="feedback-section" id="feedback">
+  <h2 class="heading">Send <span>Feedback</span></h2>
+
+  <form action="#" method="POST" class="feedback-form">
+    <div class="input-box">
+      <input type="text" name="name" placeholder="Full Name" required>
+      <input type="email" name="email" placeholder="Email Address" required>
+    </div>
+
+    <textarea name="message" rows="6" placeholder="Write your feedback..." required></textarea>
+
+    <button type="submit" class="btn">Submit Feedback</button>
+  </form>
+
+  <h3 class="sub-heading">What Our Clients Say</h3>
+
+  <div class="testimonial-container">
+    <div class="testimonial active">
+      <p>“Elitewebcraft did an amazing job on our website — it’s fast, clean, and beautifully designed.”</p>
+      <h4>— Sarah Johnson, CEO at TechNova</h4>
+    </div>
+
+    <div class="testimonial">
+      <p>“Professional and creative developer. He turned my business idea into a fully working web app!”</p>
+      <h4>— David Brown, Founder of BrightHub</h4>
+    </div>
+
+    <div class="testimonial">
+      <p>“Fast delivery, excellent communication, and top-notch coding skills. Highly recommended!”</p>
+      <h4>— Amanda Lee, Freelancer</h4>
+    </div>
+  </div>
+</section>
+
+<script>
+  // Testimonial animation script
+  let index = 0;
+  const testimonials = document.querySelectorAll('.testimonial');
+
+  function showNextTestimonial() {
+    testimonials[index].classList.remove('active');
+    index = (index + 1) % testimonials.length;
+    testimonials[index].classList.add('active');
+  }
+
+  setInterval(showNextTestimonial, 4000); // change every 4 seconds
+</script>
+
+
+  <!--feedback section design-->
+
+  <section class="feedback-section" id="feedback">
+  <h2 class="heading">Send <span>Feedback</span></h2>
+
+  <form action="#" method="POST" class="feedback-form">
+    <div class="input-box">
+      <input type="text" name="name" placeholder="Full Name" required>
+      <input type="email" name="email" placeholder="Email Address" required>
+    </div>
+
+    <textarea name="message" rows="6" placeholder="Write your feedback..." required></textarea>
+
+    <button type="submit" class="btn">Submit Feedback</button>
+  </form>
+</section>
+
+  <!--footer design-->
+  <footer class="footer">
+    <div class="footer-text">
+      <p>copyright &copy; 2025 by Elite Web Dev | All Rights Reserved.</p>
+    </div>
+
+    <div class="footer-iconTop">
+      <a href="#home"><i class='bx bx-up-arrow-alt'></i></a>
+    </div>
+  </footer>
+  
+ <!--custom js-->
+ <script src="script.js"></script>
+</body>
